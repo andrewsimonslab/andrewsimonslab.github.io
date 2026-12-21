@@ -1,0 +1,16 @@
+title: Andrew Simons Lab
+email: AlexPinch@cmail.carleton.ca
+description: >-
+	Plant life-history evolution research at Carleton University
+
+theme: minima
+
+# Controls the exact order of tabs in the top navigation bar
+header_pages:
+  - people.md
+  - papers.md
+
+# Changes the default "Posts" heading on the home page to "Updates"
+minima:
+  date_format: "%b %-d, %Y"
+
